@@ -1,0 +1,21 @@
+git init
+
+git config user.name rlcosta82
+
+git config user.email robsocosta@gmail.com
+
+git remote add origin https://github.com/rlcosta82/Aula03.git
+
+git branch -M main
+
+git status
+
+git status
+
+git add .
+
+git status
+
+git commit -m "cria o primeiro exemplo de commits p/ o github"
+
+git push origin main
